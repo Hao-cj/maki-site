@@ -27,7 +27,7 @@ window.SITE_CONTENT = {
       english: "NANJING WATER",
       description: "周末一个人，收集了南京的九种水。雨天的、湖边的、日落时的。",
       meta: "09 WATERS",
-      href: "./nanjing-water/",
+      href: "./nanjing-water/index.html",
       image: "./nanjing-water/images/nanjing-nine-grid.jpg",
       imageAlt: "南京九宫格：湖、雨、桥、倒影、雨夜的车、芦苇日落、鸭子、睡莲与夜晚湖边",
       previewIndex: "03",
