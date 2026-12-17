@@ -21,6 +21,17 @@ window.SITE_CONTENT = {
       imageAlt: "桌面上摊开的笔记本、咖啡与电脑",
       previewIndex: "02",
       previewCaption: "CURATED FEED"
+    },
+    {
+      label: "南京的水",
+      english: "NANJING WATER",
+      description: "周末一个人，收集了南京的九种水。雨天的、湖边的、日落时的。",
+      meta: "09 WATERS",
+      href: "./nanjing-water/",
+      image: "./nanjing-water/images/nanjing-nine-grid.jpg",
+      imageAlt: "南京九宫格：湖、雨、桥、倒影、雨夜的车、芦苇日落、鸭子、睡莲与夜晚湖边",
+      previewIndex: "03",
+      previewCaption: "NANJING WATER"
     }
   ],
 
