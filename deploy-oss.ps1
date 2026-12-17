@@ -144,11 +144,6 @@ function New-PublishSet {
         Copy-Item $assets -Destination (Join-Path $pub 'assets') -Recurse -Force
     }
 
-    $nanjingWater = Join-Path $script:root 'nanjing-water'
-    if (Test-Path $nanjingWater) {
-        Copy-Item $nanjingWater -Destination (Join-Path $pub 'nanjing-water') -Recurse -Force
-    }
-
     $items = Get-ChildItem -Path $pub -Recurse -File
     $mb = [math]::Round((($items | Measure-Object -Property Length -Sum).Sum / 1MB), 1)
     Write-Info "已生成发布内容：$($items.Count) 个文件，约 $mb MB"
